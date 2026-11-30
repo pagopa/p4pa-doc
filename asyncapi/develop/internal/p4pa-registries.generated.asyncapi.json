@@ -1457,6 +1457,7 @@
             "eventSubType": "REQ",
             "eventTimestamp": "2015-07-20T15:49:04-07:00",
             "eventType": "string",
+            "externalCampaignId": "string",
             "grantorId": "string",
             "iun": "string",
             "legalFactIds": [
@@ -1467,12 +1468,15 @@
             "organizationId": 0,
             "outcome": "OK",
             "recipientIndex": 0,
+            "recipientsCount": 0,
             "registryId": "string",
             "registryOrigin": "string",
             "registryType": "REGISTRY_PAGOPA",
             "requestorId": "string",
             "sendNotificationId": "string",
             "streamId": "string",
+            "subUnitCode": "string",
+            "taxonomyCode": "string",
             "traceId": "string"
           }
         ],
@@ -1523,6 +1527,9 @@
               "eventType": {
                 "type": "string"
               },
+              "externalCampaignId": {
+                "type": "string"
+              },
               "iun": {
                 "type": "string"
               },
@@ -1550,10 +1557,20 @@
                 "type": "integer",
                 "format": "int32"
               },
+              "recipientsCount": {
+                "type": "integer",
+                "format": "int32"
+              },
               "sendNotificationId": {
                 "type": "string"
               },
               "streamId": {
+                "type": "string"
+              },
+              "subUnitCode": {
+                "type": "string"
+              },
+              "taxonomyCode": {
                 "type": "string"
               }
             }
@@ -1901,7 +1918,6 @@
         "payload": {
           "schemaFormat": "application/vnd.aai.asyncapi+json;version=3.1.0",
           "schema": {
-            "type": [ ],
             "oneOf": [
               {
                 "$ref": "#/components/schemas/PaymentEventDTOObject"
@@ -1931,7 +1947,6 @@
         "payload": {
           "schemaFormat": "application/vnd.aai.asyncapi+json;version=3.1.0",
           "schema": {
-            "type": [ ],
             "oneOf": [
               {
                 "$ref": "#/components/schemas/RegistryInterfaceEventDTO"
