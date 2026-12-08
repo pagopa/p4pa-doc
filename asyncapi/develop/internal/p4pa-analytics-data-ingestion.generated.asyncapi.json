@@ -1,5 +1,5 @@
 {
-  "asyncapi": "3.0.0",
+  "asyncapi": "3.1.0",
   "info": {
     "title": "p4pa-analytics-data-ingestion",
     "version": "0.0.1",
@@ -52,15 +52,11 @@
     "schemas": {
       "Action": {
         "title": "Action",
-        "type": [
-          "string",
-          "null"
-        ],
+        "type": "string",
         "enum": [
           "I",
           "M",
-          "A",
-          null
+          "A"
         ],
         "examples": [
           "\"I\""
@@ -71,17 +67,11 @@
         "type": "object",
         "properties": {
           "creationDate": {
-            "type": [
-              "string",
-              "null"
-            ],
+            "type": "string",
             "format": "date-time"
           },
           "debtPositionId": {
-            "type": [
-              "null",
-              "integer"
-            ],
+            "type": "integer",
             "format": "int64"
           },
           "debtPositionOrigin": {
@@ -92,69 +82,46 @@
             "format": "int64"
           },
           "description": {
-            "type": [
-              "string",
-              "null"
-            ]
+            "type": "string"
           },
           "flagPuPagoPaPayment": {
             "type": "boolean"
           },
           "iupdOrg": {
-            "type": [
-              "string",
-              "null"
-            ]
+            "type": "string"
           },
           "multiDebtor": {
-            "type": [
-              "boolean",
-              "null"
-            ]
+            "type": "boolean"
           },
           "organizationId": {
             "type": "integer",
             "format": "int64"
           },
           "paymentOptions": {
+            "title": "List",
             "type": "array",
             "items": {
               "$ref": "#/components/schemas/PaymentOptionDTO"
             }
           },
           "stationId": {
-            "type": [
-              "string",
-              "null"
-            ]
+            "type": "string"
           },
           "status": {
             "$ref": "#/components/schemas/DebtPositionStatus"
           },
           "updateDate": {
-            "type": [
-              "string",
-              "null"
-            ],
+            "type": "string",
             "format": "date-time"
           },
           "updateOperatorExternalId": {
-            "type": [
-              "string",
-              "null"
-            ]
+            "type": "string"
           },
           "updateTraceId": {
-            "type": [
-              "string",
-              "null"
-            ]
+            "type": "string"
           },
           "validityDate": {
-            "type": [
-              "string",
-              "null"
-            ],
+            "type": "string",
             "format": "date"
           }
         },
@@ -274,6 +241,7 @@
         ]
       },
       "DebtPositionEventDTO": {
+        "title": "DebtPositionEventDTO",
         "type": "object",
         "examples": [
           {
@@ -424,10 +392,7 @@
       },
       "DebtPositionStatus": {
         "title": "DebtPositionStatus",
-        "type": [
-          "string",
-          "null"
-        ],
+        "type": "string",
         "enum": [
           "TO_SYNC",
           "REPORTED",
@@ -436,8 +401,7 @@
           "CANCELLED",
           "EXPIRED",
           "UNPAID",
-          "DRAFT",
-          null
+          "DRAFT"
         ],
         "examples": [
           "\"TO_SYNC\""
@@ -461,188 +425,111 @@
             "format": "int64"
           },
           "balance": {
-            "type": [
-              "string",
-              "null"
-            ]
+            "type": "string"
           },
           "creationDate": {
-            "type": [
-              "string",
-              "null"
-            ],
+            "type": "string",
             "format": "date-time"
           },
           "debtor": {
             "$ref": "#/components/schemas/PersonDTO"
           },
           "dueDate": {
-            "type": [
-              "string",
-              "null"
-            ],
+            "type": "string",
             "format": "date"
           },
           "generateNotice": {
-            "type": [
-              "boolean",
-              "null"
-            ]
+            "type": "boolean"
           },
           "ingestionFlowFileAction": {
             "$ref": "#/components/schemas/Action"
           },
           "ingestionFlowFileId": {
-            "type": [
-              "null",
-              "integer"
-            ],
+            "type": "integer",
             "format": "int64"
           },
           "ingestionFlowFileLineNumber": {
-            "type": [
-              "null",
-              "integer"
-            ],
+            "type": "integer",
             "format": "int64"
           },
           "installmentId": {
-            "type": [
-              "null",
-              "integer"
-            ],
+            "type": "integer",
             "format": "int64"
           },
           "iud": {
-            "type": [
-              "string",
-              "null"
-            ]
+            "type": "string"
           },
           "iuf": {
-            "type": [
-              "string",
-              "null"
-            ]
+            "type": "string"
           },
           "iun": {
-            "type": [
-              "string",
-              "null"
-            ]
+            "type": "string"
           },
           "iupdPagopa": {
-            "type": [
-              "string",
-              "null"
-            ]
+            "type": "string"
           },
           "iur": {
-            "type": [
-              "string",
-              "null"
-            ]
+            "type": "string"
           },
           "iuv": {
-            "type": [
-              "string",
-              "null"
-            ]
+            "type": "string"
           },
           "legacyPaymentMetadata": {
-            "type": [
-              "string",
-              "null"
-            ]
+            "type": "string"
           },
           "nav": {
-            "type": [
-              "string",
-              "null"
-            ]
+            "type": "string"
           },
           "notificationDate": {
-            "type": [
-              "string",
-              "null"
-            ],
+            "type": "string",
             "format": "date-time"
           },
           "notificationFeeCents": {
-            "type": [
-              "null",
-              "integer"
-            ],
+            "type": "integer",
             "format": "int64"
           },
           "originalRemittanceInformation": {
-            "type": [
-              "string",
-              "null"
-            ]
+            "type": "string"
           },
           "paymentOptionId": {
-            "type": [
-              "null",
-              "integer"
-            ],
+            "type": "integer",
             "format": "int64"
           },
           "receiptId": {
-            "type": [
-              "null",
-              "integer"
-            ],
+            "type": "integer",
             "format": "int64"
           },
           "remittanceInformation": {
             "type": "string"
           },
           "sourceFlowName": {
-            "type": [
-              "string",
-              "null"
-            ]
+            "type": "string"
           },
           "status": {
             "$ref": "#/components/schemas/InstallmentStatus"
           },
           "switchToExpired": {
-            "type": [
-              "boolean",
-              "null"
-            ]
+            "type": "boolean"
           },
           "syncStatus": {
             "$ref": "#/components/schemas/InstallmentSyncStatus"
           },
           "transfers": {
-            "type": [
-              "null",
-              "array"
-            ],
+            "title": "List",
+            "type": "array",
             "items": {
               "$ref": "#/components/schemas/TransferDTO"
             }
           },
           "updateDate": {
-            "type": [
-              "string",
-              "null"
-            ],
+            "type": "string",
             "format": "date-time"
           },
           "updateOperatorExternalId": {
-            "type": [
-              "string",
-              "null"
-            ]
+            "type": "string"
           },
           "updateTraceId": {
-            "type": [
-              "string",
-              "null"
-            ]
+            "type": "string"
           }
         },
         "examples": [
@@ -747,10 +634,7 @@
         "type": "object",
         "properties": {
           "syncError": {
-            "type": [
-              "string",
-              "null"
-            ]
+            "type": "string"
           },
           "syncStatusFrom": {
             "$ref": "#/components/schemas/InstallmentStatus"
@@ -835,43 +719,29 @@
         "type": "object",
         "properties": {
           "creationDate": {
-            "type": [
-              "string",
-              "null"
-            ],
+            "type": "string",
             "format": "date-time"
           },
           "debtPositionId": {
-            "type": [
-              "null",
-              "integer"
-            ],
+            "type": "integer",
             "format": "int64"
           },
           "description": {
-            "type": [
-              "string",
-              "null"
-            ]
+            "type": "string"
           },
           "installments": {
+            "title": "List",
             "type": "array",
             "items": {
               "$ref": "#/components/schemas/InstallmentDTO"
             }
           },
           "paymentOptionId": {
-            "type": [
-              "null",
-              "integer"
-            ],
+            "type": "integer",
             "format": "int64"
           },
           "paymentOptionIndex": {
-            "type": [
-              "null",
-              "integer"
-            ],
+            "type": "integer",
             "format": "int32"
           },
           "paymentOptionType": {
@@ -885,23 +755,14 @@
             "format": "int64"
           },
           "updateDate": {
-            "type": [
-              "string",
-              "null"
-            ],
+            "type": "string",
             "format": "date-time"
           },
           "updateOperatorExternalId": {
-            "type": [
-              "string",
-              "null"
-            ]
+            "type": "string"
           },
           "updateTraceId": {
-            "type": [
-              "string",
-              "null"
-            ]
+            "type": "string"
           }
         },
         "examples": [
@@ -1000,10 +861,7 @@
       },
       "PaymentOptionStatus": {
         "title": "PaymentOptionStatus",
-        "type": [
-          "string",
-          "null"
-        ],
+        "type": "string",
         "enum": [
           "TO_SYNC",
           "REPORTED",
@@ -1014,8 +872,7 @@
           "EXPIRED",
           "UNPAID",
           "UNPAYABLE",
-          "DRAFT",
-          null
+          "DRAFT"
         ],
         "examples": [
           "\"TO_SYNC\""
@@ -1039,22 +896,13 @@
         "type": "object",
         "properties": {
           "address": {
-            "type": [
-              "string",
-              "null"
-            ]
+            "type": "string"
           },
           "civic": {
-            "type": [
-              "string",
-              "null"
-            ]
+            "type": "string"
           },
           "email": {
-            "type": [
-              "string",
-              "null"
-            ]
+            "type": "string"
           },
           "entityType": {
             "$ref": "#/components/schemas/PersonEntityType"
@@ -1066,28 +914,16 @@
             "type": "string"
           },
           "location": {
-            "type": [
-              "string",
-              "null"
-            ]
+            "type": "string"
           },
           "nation": {
-            "type": [
-              "string",
-              "null"
-            ]
+            "type": "string"
           },
           "postalCode": {
-            "type": [
-              "string",
-              "null"
-            ]
+            "type": "string"
           },
           "province": {
-            "type": [
-              "string",
-              "null"
-            ]
+            "type": "string"
           }
         },
         "examples": [
@@ -1133,36 +969,21 @@
             "type": "string"
           },
           "creationDate": {
-            "type": [
-              "string",
-              "null"
-            ],
+            "type": "string",
             "format": "date-time"
           },
           "flagOwner": {
-            "type": [
-              "boolean",
-              "null"
-            ]
+            "type": "boolean"
           },
           "iban": {
-            "type": [
-              "string",
-              "null"
-            ]
+            "type": "string"
           },
           "installmentId": {
-            "type": [
-              "null",
-              "integer"
-            ],
+            "type": "integer",
             "format": "int64"
           },
           "mbdAttachment": {
-            "type": [
-              "string",
-              "null"
-            ]
+            "type": "string"
           },
           "orgFiscalCode": {
             "type": "string"
@@ -1171,37 +992,22 @@
             "type": "string"
           },
           "postalIban": {
-            "type": [
-              "string",
-              "null"
-            ]
+            "type": "string"
           },
           "remittanceInformation": {
             "type": "string"
           },
           "stampHashDocument": {
-            "type": [
-              "string",
-              "null"
-            ]
+            "type": "string"
           },
           "stampProvincialResidence": {
-            "type": [
-              "string",
-              "null"
-            ]
+            "type": "string"
           },
           "stampType": {
-            "type": [
-              "string",
-              "null"
-            ]
+            "type": "string"
           },
           "transferId": {
-            "type": [
-              "null",
-              "integer"
-            ],
+            "type": "integer",
             "format": "int64"
           },
           "transferIndex": {
@@ -1209,23 +1015,14 @@
             "format": "int32"
           },
           "updateDate": {
-            "type": [
-              "string",
-              "null"
-            ],
+            "type": "string",
             "format": "date-time"
           },
           "updateOperatorExternalId": {
-            "type": [
-              "string",
-              "null"
-            ]
+            "type": "string"
           },
           "updateTraceId": {
-            "type": [
-              "string",
-              "null"
-            ]
+            "type": "string"
           }
         },
         "examples": [
@@ -1273,7 +1070,7 @@
           "$ref": "#/components/schemas/HeadersNotDocumented"
         },
         "payload": {
-          "schemaFormat": "application/vnd.aai.asyncapi+json;version=3.0.0",
+          "schemaFormat": "application/vnd.aai.asyncapi+json;version=3.1.0",
           "schema": {
             "oneOf": [
               {
@@ -1296,7 +1093,7 @@
           "$ref": "#/components/schemas/HeadersNotDocumented"
         },
         "payload": {
-          "schemaFormat": "application/vnd.aai.asyncapi+json;version=3.0.0",
+          "schemaFormat": "application/vnd.aai.asyncapi+json;version=3.1.0",
           "schema": {
             "type": "string",
             "examples": [
