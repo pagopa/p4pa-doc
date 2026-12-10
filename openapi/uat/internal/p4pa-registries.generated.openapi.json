@@ -1928,29 +1928,6 @@
           }
         }
       },
-      "NotificationRefusedError" : {
-        "type" : "object",
-        "properties" : {
-          "code" : {
-            "type" : "string"
-          },
-          "detail" : {
-            "type" : "string"
-          },
-          "recIndex" : {
-            "type" : "integer",
-            "format" : "int32"
-          }
-        }
-      },
-      "RegistryEventSubType" : {
-        "type" : "string",
-        "enum" : [ "REQ", "RESP" ]
-      },
-      "RegistryOutcome" : {
-        "type" : "string",
-        "enum" : [ "OK", "KO" ]
-      },
       "PageMetadata" : {
         "type" : "object",
         "properties" : {
@@ -1975,6 +1952,29 @@
       "PaymentEventType" : {
         "type" : "string",
         "enum" : [ "DP_CREATED", "DP_UPDATED", "DP_CANCELLED", "DPI_ADDED", "DPI_UPDATED", "DPI_CANCELLED", "DPI_EXPIRED", "DPI_REPORTED", "RT_RECEIVED", "SYNC_ERROR", "IO_NOTIFIED", "SEND_NOTIFICATION_CREATED", "SEND_NOTIFICATION_ERROR", "SEND_NOTIFICATION_DATE" ]
+      },
+      "NotificationRefusedError" : {
+        "type" : "object",
+        "properties" : {
+          "code" : {
+            "type" : "string"
+          },
+          "detail" : {
+            "type" : "string"
+          },
+          "recIndex" : {
+            "type" : "integer",
+            "format" : "int32"
+          }
+        }
+      },
+      "RegistryEventSubType" : {
+        "type" : "string",
+        "enum" : [ "REQ", "RESP" ]
+      },
+      "RegistryOutcome" : {
+        "type" : "string",
+        "enum" : [ "OK", "KO" ]
       },
       "RegistrySilEventType" : {
         "type" : "string",
@@ -2351,19 +2351,16 @@
             "type" : "string"
           },
           "brokerFiscalCode" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           },
           "orgFiscalCode" : {
             "type" : "string"
           },
           "iuv" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           },
           "nav" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           },
           "eventType" : {
             "$ref" : "#/components/schemas/RegistrySilEventType"
@@ -2381,8 +2378,7 @@
             "$ref" : "#/components/schemas/RegistryOutcome"
           },
           "body" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           }
         }
       },
@@ -2410,8 +2406,7 @@
             }
           },
           "traceId" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           }
         }
       },
@@ -2588,35 +2583,28 @@
             "type" : "string"
           },
           "brokerStationId" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           },
           "orgFiscalCode" : {
             "type" : "string"
           },
           "iuv" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           },
           "nav" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           },
           "ccp" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           },
           "pspId" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           },
           "pspChannelId" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           },
           "paymentMethod" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           },
           "eventCategory" : {
             "$ref" : "#/components/schemas/RegistryEventCategory"
@@ -2637,8 +2625,97 @@
             "$ref" : "#/components/schemas/RegistryOutcome"
           },
           "body" : {
+            "type" : "string"
+          }
+        }
+      },
+      "DebtPositionRegistry" : {
+        "type" : "object",
+        "properties" : {
+          "creationDate" : {
             "type" : "string",
-            "nullable" : true
+            "format" : "date-time"
+          },
+          "updateDate" : {
+            "type" : "string",
+            "format" : "date-time"
+          },
+          "updateOperatorExternalId" : {
+            "type" : "string"
+          },
+          "updateTraceId" : {
+            "type" : "string"
+          },
+          "eventId" : {
+            "type" : "string"
+          },
+          "eventType" : {
+            "$ref" : "#/components/schemas/PaymentEventType"
+          },
+          "eventDateTime" : {
+            "type" : "string",
+            "format" : "date-time"
+          },
+          "eventDescription" : {
+            "type" : "string"
+          },
+          "operatorExternalUserId" : {
+            "type" : "string"
+          },
+          "traceId" : {
+            "type" : "string"
+          },
+          "debtPositionId" : {
+            "type" : "integer",
+            "format" : "int64"
+          },
+          "organizationId" : {
+            "type" : "integer",
+            "format" : "int64"
+          },
+          "_links" : {
+            "$ref" : "#/components/schemas/Links"
+          }
+        }
+      },
+      "PagedModelDebtPositionRegistry" : {
+        "type" : "object",
+        "properties" : {
+          "_embedded" : {
+            "type" : "object",
+            "properties" : {
+              "debtPositionRegistries" : {
+                "type" : "array",
+                "items" : {
+                  "$ref" : "#/components/schemas/DebtPositionRegistry"
+                }
+              }
+            }
+          },
+          "_links" : {
+            "$ref" : "#/components/schemas/Links"
+          },
+          "page" : {
+            "$ref" : "#/components/schemas/PageMetadata"
+          }
+        }
+      },
+      "CollectionModelDebtPositionRegistry" : {
+        "type" : "object",
+        "properties" : {
+          "_embedded" : {
+            "type" : "object",
+            "properties" : {
+              "debtPositionRegistries" : {
+                "type" : "array",
+                "items" : {
+                  "$ref" : "#/components/schemas/DebtPositionRegistry"
+                }
+              }
+            }
+          },
+          "_links" : {
+            "$ref" : "#/components/schemas/Links"
           }
         }
       },
@@ -2796,99 +2873,6 @@
           }
         }
       },
-      "InstallmentRegistry" : {
-        "type" : "object",
-        "properties" : {
-          "creationDate" : {
-            "type" : "string",
-            "format" : "date-time"
-          },
-          "updateDate" : {
-            "type" : "string",
-            "format" : "date-time"
-          },
-          "updateOperatorExternalId" : {
-            "type" : "string"
-          },
-          "updateTraceId" : {
-            "type" : "string"
-          },
-          "eventId" : {
-            "type" : "string"
-          },
-          "eventType" : {
-            "$ref" : "#/components/schemas/PaymentEventType"
-          },
-          "eventDateTime" : {
-            "type" : "string",
-            "format" : "date-time"
-          },
-          "eventDescription" : {
-            "type" : "string"
-          },
-          "operatorExternalUserId" : {
-            "type" : "string"
-          },
-          "traceId" : {
-            "type" : "string"
-          },
-          "debtPositionId" : {
-            "type" : "integer",
-            "format" : "int64"
-          },
-          "organizationId" : {
-            "type" : "integer",
-            "format" : "int64"
-          },
-          "nav" : {
-            "type" : "string"
-          },
-          "_links" : {
-            "$ref" : "#/components/schemas/Links"
-          }
-        }
-      },
-      "PagedModelInstallmentRegistry" : {
-        "type" : "object",
-        "properties" : {
-          "_embedded" : {
-            "type" : "object",
-            "properties" : {
-              "installmentRegistries" : {
-                "type" : "array",
-                "items" : {
-                  "$ref" : "#/components/schemas/InstallmentRegistry"
-                }
-              }
-            }
-          },
-          "_links" : {
-            "$ref" : "#/components/schemas/Links"
-          },
-          "page" : {
-            "$ref" : "#/components/schemas/PageMetadata"
-          }
-        }
-      },
-      "CollectionModelInstallmentRegistry" : {
-        "type" : "object",
-        "properties" : {
-          "_embedded" : {
-            "type" : "object",
-            "properties" : {
-              "installmentRegistries" : {
-                "type" : "array",
-                "items" : {
-                  "$ref" : "#/components/schemas/InstallmentRegistry"
-                }
-              }
-            }
-          },
-          "_links" : {
-            "$ref" : "#/components/schemas/Links"
-          }
-        }
-      },
       "SilRegistry" : {
         "required" : [ "brokerFiscalCode", "dateTime", "eventSubType", "eventType", "grantorId", "orgFiscalCode", "outcome", "registryId", "registryOrigin", "requestorId", "traceId" ],
         "type" : "object",
@@ -2978,7 +2962,7 @@
           }
         }
       },
-      "DebtPositionRegistry" : {
+      "InstallmentRegistry" : {
         "type" : "object",
         "properties" : {
           "creationDate" : {
@@ -3022,21 +3006,24 @@
             "type" : "integer",
             "format" : "int64"
           },
+          "nav" : {
+            "type" : "string"
+          },
           "_links" : {
             "$ref" : "#/components/schemas/Links"
           }
         }
       },
-      "PagedModelDebtPositionRegistry" : {
+      "PagedModelInstallmentRegistry" : {
         "type" : "object",
         "properties" : {
           "_embedded" : {
             "type" : "object",
             "properties" : {
-              "debtPositionRegistries" : {
+              "installmentRegistries" : {
                 "type" : "array",
                 "items" : {
-                  "$ref" : "#/components/schemas/DebtPositionRegistry"
+                  "$ref" : "#/components/schemas/InstallmentRegistry"
                 }
               }
             }
@@ -3049,16 +3036,16 @@
           }
         }
       },
-      "CollectionModelDebtPositionRegistry" : {
+      "CollectionModelInstallmentRegistry" : {
         "type" : "object",
         "properties" : {
           "_embedded" : {
             "type" : "object",
             "properties" : {
-              "debtPositionRegistries" : {
+              "installmentRegistries" : {
                 "type" : "array",
                 "items" : {
-                  "$ref" : "#/components/schemas/DebtPositionRegistry"
+                  "$ref" : "#/components/schemas/InstallmentRegistry"
                 }
               }
             }
