@@ -943,8 +943,7 @@
           "description" : "if true, the response will contain the receipt bytes",
           "required" : false,
           "schema" : {
-            "type" : "boolean",
-            "nullable" : true
+            "type" : "boolean"
           }
         } ],
         "responses" : {
@@ -1004,8 +1003,7 @@
           "description" : "If the nav is payable, this parameter is used to specify the url to redirect the navigation flow to, after completing the payment operation. If not set, a generic PU page will be used. The parameters paymentId and outcome (OK/KO) will be added to query string of url. ",
           "required" : false,
           "schema" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           }
         } ],
         "responses" : {
@@ -1266,8 +1264,7 @@
           "description" : "organization IPA code to filter results",
           "required" : false,
           "schema" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           }
         } ],
         "responses" : {
@@ -1346,8 +1343,7 @@
           "required" : false,
           "schema" : {
             "type" : "string",
-            "format" : "date-time",
-            "nullable" : true
+            "format" : "date-time"
           }
         }, {
           "name" : "dateTo",
@@ -1356,8 +1352,7 @@
           "required" : false,
           "schema" : {
             "type" : "string",
-            "format" : "date-time",
-            "nullable" : true
+            "format" : "date-time"
           }
         }, {
           "name" : "ipaCode",
@@ -1365,8 +1360,7 @@
           "description" : "organization IPA code to filter results",
           "required" : false,
           "schema" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           }
         } ],
         "responses" : {
@@ -1421,7 +1415,6 @@
     "schemas" : {
       "Action" : {
         "type" : "string",
-        "nullable" : true,
         "enum" : [ "I", "M", "A" ]
       },
       "DebtPositionDTO" : {
@@ -1430,16 +1423,13 @@
         "properties" : {
           "debtPositionId" : {
             "type" : "integer",
-            "format" : "int64",
-            "nullable" : true
+            "format" : "int64"
           },
           "iupdOrg" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           },
           "description" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           },
           "status" : {
             "$ref" : "#/components/schemas/DebtPositionStatus"
@@ -1452,8 +1442,7 @@
             "format" : "int64"
           },
           "stationId" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           },
           "debtPositionTypeOrgId" : {
             "type" : "integer",
@@ -1461,33 +1450,27 @@
           },
           "validityDate" : {
             "type" : "string",
-            "format" : "date",
-            "nullable" : true
+            "format" : "date"
           },
           "multiDebtor" : {
-            "type" : "boolean",
-            "nullable" : true
+            "type" : "boolean"
           },
           "flagPuPagoPaPayment" : {
             "type" : "boolean"
           },
           "creationDate" : {
             "type" : "string",
-            "format" : "date-time",
-            "nullable" : true
+            "format" : "date-time"
           },
           "updateDate" : {
             "type" : "string",
-            "format" : "date-time",
-            "nullable" : true
+            "format" : "date-time"
           },
           "updateOperatorExternalId" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           },
           "updateTraceId" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           },
           "paymentOptions" : {
             "type" : "array",
@@ -1503,7 +1486,6 @@
       },
       "DebtPositionStatus" : {
         "type" : "string",
-        "nullable" : true,
         "enum" : [ "TO_SYNC", "REPORTED", "PAID", "PARTIALLY_PAID", "CANCELLED", "EXPIRED", "UNPAID", "DRAFT" ]
       },
       "InstallmentDTO" : {
@@ -1512,13 +1494,11 @@
         "properties" : {
           "installmentId" : {
             "type" : "integer",
-            "format" : "int64",
-            "nullable" : true
+            "format" : "int64"
           },
           "paymentOptionId" : {
             "type" : "integer",
-            "format" : "int64",
-            "nullable" : true
+            "format" : "int64"
           },
           "status" : {
             "$ref" : "#/components/schemas/InstallmentStatus"
@@ -1527,50 +1507,39 @@
             "$ref" : "#/components/schemas/InstallmentSyncStatus"
           },
           "iupdPagopa" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           },
           "generateNotice" : {
-            "type" : "boolean",
-            "nullable" : true
+            "type" : "boolean"
           },
           "iud" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           },
           "iuv" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           },
           "iur" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           },
           "iuf" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           },
           "nav" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           },
           "iun" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           },
           "dueDate" : {
             "type" : "string",
-            "format" : "date",
-            "nullable" : true
+            "format" : "date"
           },
           "switchToExpired" : {
-            "type" : "boolean",
-            "nullable" : true
+            "type" : "boolean"
           },
           "notificationFeeCents" : {
             "type" : "integer",
-            "format" : "int64",
-            "nullable" : true
+            "format" : "int64"
           },
           "amountCents" : {
             "type" : "integer",
@@ -1580,71 +1549,58 @@
             "type" : "string"
           },
           "balance" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           },
           "legacyPaymentMetadata" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           },
           "debtor" : {
             "$ref" : "#/components/schemas/PersonDTO"
           },
           "transfers" : {
             "type" : "array",
-            "nullable" : true,
             "items" : {
               "$ref" : "#/components/schemas/TransferDTO"
             }
           },
           "notificationDate" : {
             "type" : "string",
-            "format" : "date-time",
-            "nullable" : true
+            "format" : "date-time"
           },
           "ingestionFlowFileId" : {
             "type" : "integer",
-            "format" : "int64",
-            "nullable" : true
+            "format" : "int64"
           },
           "ingestionFlowFileLineNumber" : {
             "type" : "integer",
-            "format" : "int64",
-            "nullable" : true
+            "format" : "int64"
           },
           "ingestionFlowFileAction" : {
             "$ref" : "#/components/schemas/Action"
           },
           "sourceFlowName" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           },
           "receiptId" : {
             "type" : "integer",
-            "format" : "int64",
-            "nullable" : true
+            "format" : "int64"
           },
           "creationDate" : {
             "type" : "string",
-            "format" : "date-time",
-            "nullable" : true
+            "format" : "date-time"
           },
           "updateDate" : {
             "type" : "string",
-            "format" : "date-time",
-            "nullable" : true
+            "format" : "date-time"
           },
           "updateOperatorExternalId" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           },
           "updateTraceId" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           },
           "originalRemittanceInformation" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           }
         }
       },
@@ -1663,8 +1619,7 @@
             "$ref" : "#/components/schemas/InstallmentStatus"
           },
           "syncError" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           }
         }
       },
@@ -1674,13 +1629,11 @@
         "properties" : {
           "paymentOptionId" : {
             "type" : "integer",
-            "format" : "int64",
-            "nullable" : true
+            "format" : "int64"
           },
           "debtPositionId" : {
             "type" : "integer",
-            "format" : "int64",
-            "nullable" : true
+            "format" : "int64"
           },
           "totalAmountCents" : {
             "type" : "integer",
@@ -1690,34 +1643,28 @@
             "$ref" : "#/components/schemas/PaymentOptionStatus"
           },
           "description" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           },
           "paymentOptionType" : {
             "$ref" : "#/components/schemas/PaymentOptionType"
           },
           "paymentOptionIndex" : {
             "type" : "integer",
-            "format" : "int32",
-            "nullable" : true
+            "format" : "int32"
           },
           "creationDate" : {
             "type" : "string",
-            "format" : "date-time",
-            "nullable" : true
+            "format" : "date-time"
           },
           "updateDate" : {
             "type" : "string",
-            "format" : "date-time",
-            "nullable" : true
+            "format" : "date-time"
           },
           "updateOperatorExternalId" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           },
           "updateTraceId" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           },
           "installments" : {
             "type" : "array",
@@ -1729,7 +1676,6 @@
       },
       "PaymentOptionStatus" : {
         "type" : "string",
-        "nullable" : true,
         "enum" : [ "TO_SYNC", "REPORTED", "PAID", "PARTIALLY_PAID", "CANCELLED", "INVALID", "EXPIRED", "UNPAID", "UNPAYABLE", "DRAFT" ]
       },
       "PaymentOptionType" : {
@@ -1750,32 +1696,25 @@
             "type" : "string"
           },
           "address" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           },
           "civic" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           },
           "postalCode" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           },
           "location" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           },
           "province" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           },
           "nation" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           },
           "email" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           }
         }
       },
@@ -1801,24 +1740,19 @@
             "type" : "string"
           },
           "stampType" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           },
           "stampHashDocument" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           },
           "stampProvincialResidence" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           },
           "iban" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           },
           "postalIban" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           },
           "category" : {
             "type" : "string"
@@ -1868,8 +1802,7 @@
             }
           },
           "traceId" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           }
         }
       },
@@ -1878,17 +1811,14 @@
         "type" : "object",
         "properties" : {
           "debtPositionDescription" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           },
           "validityDate" : {
             "type" : "string",
-            "format" : "date",
-            "nullable" : true
+            "format" : "date"
           },
           "paymentOptionDescription" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           },
           "installments" : {
             "type" : "array",
@@ -1914,16 +1844,13 @@
         "type" : "object",
         "properties" : {
           "sendNotificationId" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           },
           "preloadUrl" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           },
           "status" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           }
         }
       },
@@ -1935,15 +1862,13 @@
             "type" : "string"
           },
           "zip" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           },
           "municipality" : {
             "type" : "string"
           },
           "province" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           }
         }
       },
@@ -1951,21 +1876,18 @@
         "type" : "object",
         "properties" : {
           "digest" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           },
           "contentType" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           },
           "fileName" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           }
         }
       },
       "CreateNotificationRequest" : {
-        "required" : [ "externalCampaignId", "notificationFeePolicy", "organizationId", "paProtocolNumber", "physicalCommunicationType", "recipients" ],
+        "required" : [ "externalCampaignId", "notificationFeePolicy", "organizationId", "paProtocolNumber", "physicalCommunicationType", "recipients", "subject" ],
         "type" : "object",
         "properties" : {
           "organizationId" : {
@@ -1983,51 +1905,50 @@
           },
           "documents" : {
             "type" : "array",
-            "nullable" : true,
             "items" : {
               "$ref" : "#/components/schemas/Document"
             }
           },
           "notificationFeePolicy" : {
-            "$ref" : "#/components/schemas/NotificationFeePolicyEnum"
+            "$ref" : "#/components/schemas/NotificationFeePolicyDTO"
           },
           "physicalCommunicationType" : {
             "$ref" : "#/components/schemas/PhysicalCommunicationTypeEnum"
           },
+          "subject" : {
+            "type" : "string"
+          },
           "senderDenomination" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           },
           "senderTaxId" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           },
-          "amount" : {
-            "type" : "number",
-            "nullable" : true
+          "amountCents" : {
+            "type" : "integer",
+            "format" : "int32"
           },
           "paymentExpirationDate" : {
             "type" : "string",
-            "format" : "date",
-            "nullable" : true
+            "format" : "date"
           },
           "taxonomyCode" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           },
-          "paFee" : {
+          "paFeeCents" : {
             "maximum" : 100,
             "minimum" : 0,
             "type" : "integer",
-            "format" : "int32",
-            "nullable" : true
+            "format" : "int32"
           },
           "vat" : {
             "maximum" : 100,
             "minimum" : 0,
             "type" : "integer",
-            "format" : "int32",
-            "nullable" : true
+            "format" : "int32"
+          },
+          "pagoPaIntMode" : {
+            "$ref" : "#/components/schemas/PagoPaIntModeEnum"
           },
           "externalCampaignId" : {
             "maxLength" : 32,
@@ -2036,14 +1957,12 @@
             "type" : "string"
           },
           "subUnitCode" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           },
           "campaignName" : {
             "maxLength" : 64,
             "minLength" : 0,
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           }
         }
       },
@@ -2051,16 +1970,13 @@
         "type" : "object",
         "properties" : {
           "digest" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           },
           "contentType" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           },
           "fileName" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           }
         }
       },
@@ -2094,7 +2010,7 @@
           }
         }
       },
-      "NotificationFeePolicyEnum" : {
+      "NotificationFeePolicyDTO" : {
         "type" : "string",
         "enum" : [ "FLAT_RATE", "DELIVERY_MODE" ]
       },
@@ -2115,6 +2031,10 @@
             "$ref" : "#/components/schemas/Attachment"
           }
         }
+      },
+      "PagoPaIntModeEnum" : {
+        "type" : "string",
+        "enum" : [ "NONE", "SYNC", "ASYNC" ]
       },
       "Payment" : {
         "type" : "object",
@@ -2152,7 +2072,6 @@
           },
           "payments" : {
             "type" : "array",
-            "nullable" : true,
             "items" : {
               "$ref" : "#/components/schemas/Payment"
             }
@@ -2170,7 +2089,6 @@
       "OutcomeEnum" : {
         "type" : "string",
         "description" : "the outcome of payment request",
-        "nullable" : true,
         "enum" : [ "OK", "ALREADY_PAID", "NOT_PAYABLE", "NOT_FOUND" ]
       },
       "PaymentResponse" : {
@@ -2178,18 +2096,15 @@
         "properties" : {
           "triggerPaymentUrl" : {
             "type" : "string",
-            "description" : "the url to trigger the payment operation",
-            "nullable" : true
+            "description" : "the url to trigger the payment operation"
           },
           "downloadNoticeUrl" : {
             "type" : "string",
-            "description" : "the url to download the payment notice as pdf file (not applicable to immediate payments)",
-            "nullable" : true
+            "description" : "the url to download the payment notice as pdf file (not applicable to immediate payments)"
           },
           "paymentId" : {
             "type" : "string",
-            "description" : "id to query payment operation status",
-            "nullable" : true
+            "description" : "id to query payment operation status"
           },
           "outcome" : {
             "$ref" : "#/components/schemas/OutcomeEnum"
@@ -2211,8 +2126,7 @@
           },
           "callbackUrl" : {
             "type" : "string",
-            "description" : "the url to redirect the navigation flow to, after completing the payment operation. If not set, a generic PU page will be used. The parameters paymentId and outcome (OK/KO) will be added to query string of url. ",
-            "nullable" : true
+            "description" : "the url to redirect the navigation flow to, after completing the payment operation. If not set, a generic PU page will be used. The parameters paymentId and outcome (OK/KO) will be added to query string of url. "
           }
         }
       },
@@ -2224,29 +2138,24 @@
             "type" : "string"
           },
           "iud" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           },
           "notificationFeeCents" : {
             "type" : "integer",
-            "format" : "int64",
-            "nullable" : true
+            "format" : "int64"
           },
           "totalAmountCents" : {
             "type" : "integer",
             "format" : "int64"
           },
           "description" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           },
           "balance" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           },
           "stationId" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           },
           "debtor" : {
             "$ref" : "#/components/schemas/PersonDTO"
@@ -2293,7 +2202,7 @@
       },
       "IngestionFlowFileTypeEnum" : {
         "type" : "string",
-        "enum" : [ "RECEIPT", "RECEIPT_PAGOPA", "PAYMENTS_REPORTING", "PAYMENTS_REPORTING_PAGOPA", "TREASURY_OPI", "TREASURY_CSV", "TREASURY_XLS", "TREASURY_POSTE", "TREASURY_CSV_COMPLETE", "DP_INSTALLMENTS", "PAYMENT_NOTIFICATION", "ORGANIZATIONS", "ORGANIZATIONS_SIL_SERVICE", "DEBT_POSITIONS_TYPE", "DEBT_POSITIONS_TYPE_ORG", "DEBT_POSITIONS_TYPE_ORG_OPERATORS", "ASSESSMENTS", "ASSESSMENTS_REGISTRY", "SEND_NOTIFICATION" ]
+        "enum" : [ "RECEIPT", "RECEIPT_PAGOPA", "PAYMENTS_REPORTING", "PAYMENTS_REPORTING_PAGOPA", "TREASURY_OPI", "TREASURY_CSV", "TREASURY_XLS", "TREASURY_POSTE", "TREASURY_CSV_COMPLETE", "DP_INSTALLMENTS", "PAYMENT_NOTIFICATION", "ORGANIZATIONS", "ORGANIZATIONS_SIL_SERVICE", "DEBT_POSITIONS_TYPE", "DEBT_POSITIONS_TYPE_ORG", "ASSESSMENTS", "ASSESSMENTS_REGISTRY", "SEND_NOTIFICATION" ]
       },
       "ExportFileResponseDTO" : {
         "required" : [ "exportId" ],
@@ -2309,13 +2218,11 @@
         "properties" : {
           "from" : {
             "type" : "string",
-            "format" : "date-time",
-            "nullable" : true
+            "format" : "date-time"
           },
           "to" : {
             "type" : "string",
-            "format" : "date-time",
-            "nullable" : true
+            "format" : "date-time"
           }
         }
       },
@@ -2329,8 +2236,7 @@
             "$ref" : "#/components/schemas/OffsetDateTimeIntervalFilter"
           },
           "debtPositionTypeOrgCode" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           }
         }
       },
@@ -2354,25 +2260,21 @@
         "properties" : {
           "iufs" : {
             "type" : "array",
-            "nullable" : true,
             "items" : {
               "type" : "string"
             }
           },
           "iud" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           },
           "iuvs" : {
             "type" : "array",
-            "nullable" : true,
             "items" : {
               "type" : "string"
             }
           },
           "iurs" : {
             "type" : "array",
-            "nullable" : true,
             "items" : {
               "type" : "string"
             }
@@ -2380,7 +2282,6 @@
           "label" : {
             "uniqueItems" : true,
             "type" : "array",
-            "nullable" : true,
             "items" : {
               "$ref" : "#/components/schemas/LabelEnum"
             }
@@ -2404,34 +2305,27 @@
             "$ref" : "#/components/schemas/LocalDateIntervalFilter"
           },
           "regulationUniqueIdentifier" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           },
           "accountRegistryCode" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           },
           "billAmountCents" : {
             "type" : "integer",
-            "format" : "int64",
-            "nullable" : true
+            "format" : "int64"
           },
           "remittanceInformation" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           },
           "pspCompanyName" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           },
           "pspLastName" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           },
           "debtPositionTypeOrgCodes" : {
             "uniqueItems" : true,
             "type" : "array",
-            "nullable" : true,
             "items" : {
               "type" : "string"
             }
@@ -2462,13 +2356,11 @@
         "properties" : {
           "from" : {
             "type" : "string",
-            "format" : "date",
-            "nullable" : true
+            "format" : "date"
           },
           "to" : {
             "type" : "string",
-            "format" : "date",
-            "nullable" : true
+            "format" : "date"
           }
         }
       },
@@ -2476,8 +2368,12 @@
         "type" : "string",
         "enum" : [ "WAITING_FILE", "SENDING", "REGISTERED", "UPLOADED", "IN_VALIDATION", "ACCEPTED", "REFUSED", "DELIVERING", "DELIVERED", "VIEWED", "EFFECTIVE_DATE", "PAID", "UNREACHABLE", "CANCELLED", "RETURNED_TO_SENDER" ]
       },
+      "NotificationStatusV26DTO" : {
+        "type" : "string",
+        "enum" : [ "IN_VALIDATION", "ACCEPTED", "REFUSED", "DELIVERING", "DELIVERED", "VIEWED", "EFFECTIVE_DATE", "PAID", "UNREACHABLE", "CANCELLED", "RETURNED_TO_SENDER", "PU_PAID" ]
+      },
       "SendNotificationDTO" : {
-        "required" : [ "campaignId", "organizationId", "payments", "sendNotificationId", "status" ],
+        "required" : [ "campaignId", "organizationId", "payments", "sendNotificationId", "status", "subject" ],
         "type" : "object",
         "properties" : {
           "sendNotificationId" : {
@@ -2486,13 +2382,25 @@
           "campaignId" : {
             "type" : "string"
           },
+          "externalCampaignId" : {
+            "type" : "string"
+          },
           "organizationId" : {
             "type" : "integer",
             "format" : "int64"
           },
+          "orgSubUnitCode" : {
+            "type" : "string"
+          },
           "iun" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
+          },
+          "taxonomyCode" : {
+            "type" : "string"
+          },
+          "recipientsCount" : {
+            "type" : "integer",
+            "format" : "int32"
           },
           "payments" : {
             "type" : "array",
@@ -2500,12 +2408,23 @@
               "$ref" : "#/components/schemas/SendNotificationPaymentsDTO"
             }
           },
+          "subject" : {
+            "type" : "string"
+          },
           "status" : {
             "$ref" : "#/components/schemas/NotificationStatus"
           },
+          "history" : {
+            "type" : "array",
+            "items" : {
+              "$ref" : "#/components/schemas/StreamEventSummaryDTO"
+            }
+          },
+          "notificationRequestId" : {
+            "type" : "string"
+          },
           "errors" : {
             "type" : "array",
-            "nullable" : true,
             "items" : {
               "type" : "string"
             }
@@ -2518,8 +2437,7 @@
         "properties" : {
           "debtPositionId" : {
             "type" : "integer",
-            "format" : "int64",
-            "nullable" : true
+            "format" : "int64"
           },
           "navList" : {
             "type" : "array",
@@ -2529,14 +2447,27 @@
           },
           "notificationDate" : {
             "type" : "string",
-            "format" : "date-time",
-            "nullable" : true
+            "format" : "date-time"
           }
         }
       },
+      "StreamEventSummaryDTO" : {
+        "type" : "object",
+        "properties" : {
+          "newNotificationStatus" : {
+            "$ref" : "#/components/schemas/NotificationStatusV26DTO"
+          },
+          "timelineElementCategory" : {
+            "$ref" : "#/components/schemas/TimelineElementCategoryV27DTO"
+          }
+        }
+      },
+      "TimelineElementCategoryV27DTO" : {
+        "type" : "string",
+        "enum" : [ "SENDER_ACK_CREATION_REQUEST", "VALIDATE_NORMALIZE_ADDRESSES_REQUEST", "NORMALIZED_ADDRESS", "REQUEST_ACCEPTED", "SEND_COURTESY_MESSAGE", "GET_ADDRESS", "PUBLIC_REGISTRY_CALL", "PUBLIC_REGISTRY_RESPONSE", "SCHEDULE_ANALOG_WORKFLOW", "SCHEDULE_DIGITAL_WORKFLOW", "PREPARE_DIGITAL_DOMICILE", "SEND_DIGITAL_DOMICILE", "SEND_DIGITAL_PROGRESS", "SEND_DIGITAL_FEEDBACK", "REFINEMENT", "SCHEDULE_REFINEMENT", "DIGITAL_DELIVERY_CREATION_REQUEST", "DIGITAL_SUCCESS_WORKFLOW", "DIGITAL_FAILURE_WORKFLOW", "ANALOG_SUCCESS_WORKFLOW", "ANALOG_FAILURE_WORKFLOW", "PREPARE_SIMPLE_REGISTERED_LETTER", "SEND_SIMPLE_REGISTERED_LETTER", "SEND_SIMPLE_REGISTERED_LETTER_PROGRESS", "NOTIFICATION_VIEWED_CREATION_REQUEST", "NOTIFICATION_VIEWED", "PREPARE_ANALOG_DOMICILE", "SEND_ANALOG_DOMICILE", "SEND_ANALOG_PROGRESS", "SEND_ANALOG_FEEDBACK", "PAYMENT", "COMPLETELY_UNREACHABLE", "COMPLETELY_UNREACHABLE_CREATION_REQUEST", "REQUEST_REFUSED", "AAR_CREATION_REQUEST", "AAR_GENERATION", "NOT_HANDLED", "PROBABLE_SCHEDULING_ANALOG_DATE", "NOTIFICATION_CANCELLATION_REQUEST", "NOTIFICATION_CANCELLED", "PREPARE_ANALOG_DOMICILE_FAILURE", "NOTIFICATION_RADD_RETRIEVED", "ANALOG_WORKFLOW_RECIPIENT_DECEASED", "PUBLIC_REGISTRY_VALIDATION_CALL", "PUBLIC_REGISTRY_VALIDATION_RESPONSE", "PU_PAYMENT" ]
+      },
       "FileStatus" : {
         "type" : "string",
-        "nullable" : true,
         "enum" : [ "WAITING", "READY", "UPLOADED", "EXPIRED" ]
       },
       "LegalFactCategoryDTO" : {
@@ -2561,8 +2492,7 @@
           },
           "downloadDate" : {
             "type" : "string",
-            "format" : "date-time",
-            "nullable" : true
+            "format" : "date-time"
           }
         }
       },
@@ -2577,12 +2507,10 @@
             "type" : "number"
           },
           "url" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           },
           "retryAfter" : {
-            "type" : "number",
-            "nullable" : true
+            "type" : "number"
           }
         }
       },
@@ -2601,13 +2529,11 @@
           },
           "receiptBytes" : {
             "type" : "string",
-            "format" : "byte",
-            "nullable" : true
+            "format" : "byte"
           },
           "lastUpdateDateTime" : {
             "type" : "string",
-            "format" : "date-time",
-            "nullable" : true
+            "format" : "date-time"
           }
         }
       },
@@ -2627,17 +2553,14 @@
             "type" : "string"
           },
           "orgName" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           },
           "mbdAttachment" : {
             "type" : "string",
-            "format" : "byte",
-            "nullable" : true
+            "format" : "byte"
           },
           "iban" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           },
           "remittanceInformation" : {
             "type" : "string"
@@ -2664,8 +2587,7 @@
             "type" : "string"
           },
           "paymentNote" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           },
           "orgFiscalCode" : {
             "type" : "string"
@@ -2687,19 +2609,16 @@
             "type" : "string"
           },
           "officeName" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           },
           "idPsp" : {
             "type" : "string"
           },
           "pspFiscalCode" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           },
           "pspPartitaIva" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           },
           "pspCompanyName" : {
             "type" : "string"
@@ -2711,32 +2630,26 @@
             "type" : "string"
           },
           "paymentMethod" : {
-            "type" : "string",
-            "nullable" : true
+            "type" : "string"
           },
           "feeCents" : {
             "type" : "integer",
-            "format" : "int64",
-            "nullable" : true
+            "format" : "int64"
           },
           "paymentDateTime" : {
             "type" : "string",
-            "format" : "date-time",
-            "nullable" : true
+            "format" : "date-time"
           },
           "applicationDate" : {
             "type" : "string",
-            "format" : "date-time",
-            "nullable" : true
+            "format" : "date-time"
           },
           "transferDate" : {
             "type" : "string",
-            "format" : "date-time",
-            "nullable" : true
+            "format" : "date-time"
           },
           "standin" : {
-            "type" : "boolean",
-            "nullable" : true
+            "type" : "boolean"
           },
           "debtor" : {
             "$ref" : "#/components/schemas/PersonDTO"
@@ -2766,7 +2679,6 @@
       },
       "CodeEnum" : {
         "type" : "string",
-        "nullable" : true,
         "enum" : [ "INPUT_FILE", "OUTPUT_FILE", "DISCARDED_FILE", "PAYMENT_NOTICE_FILE" ]
       },
       "DownloadUrl" : {
@@ -2794,8 +2706,7 @@
           },
           "lastUpdateDateTime" : {
             "type" : "string",
-            "format" : "date-time",
-            "nullable" : true
+            "format" : "date-time"
           },
           "downloadUrls" : {
             "type" : "array",
