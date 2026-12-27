@@ -1,5 +1,30 @@
 # 🕗 Changelog
 
+## Release PROVA (28/12/2026) `PU_PROVA`
+
+### 🚀 Novità principali
+...
+
+### ✅ Bug Fix
+...
+
+### ⚠️ Impatti operativi
+...
+
+### 📋 Release Manifest
+
+ℹ️ Tutti i componenti inclusi nella release sono versionati, oltre che tramite il proprio tag applicativo,
+anche tramite il tag di piattaforma `PU_PROVA`,
+utilizzabile per identificare la release di appartenenza e per reperire le corrispondenti immagini Docker.
+
+#### 📍 Core
+
+| Tier | Repository | Versione | Container Image | Release Notes | Diff release precedente |
+|------|------------|----------|-----------------|---------------|-------------------------|
+| BE: inbound/outbound | [p4pa-auth](https://github.com/pagopa/p4pa-auth/tree/v1.1.0) | v1.1.0 | [ghcr.io/pagopa/p4pa-auth:v1.1.0](https://github.com/pagopa/p4pa-auth/pkgs/container/p4pa-auth/831898243?tag=v1.1.0) | [link](https://github.com/pagopa/p4pa-auth/releases/tag/v1.1.0) | - |
+
+---
+
 ## Release 1.0.0 (25/05/2026) `PU_v1.0.0`
 
 ### 🚀 Novità principali
